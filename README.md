@@ -35,12 +35,12 @@ RDS pricing has four components: the instance class (hourly), storage (per GB-mo
 
 When to choose RDS vs alternatives:
 
-Scenario                                                                Consider
-New app on AWS, relational workload                                     Aurora (MySQL/PostgreSQL compat.)
-Need full PostgreSQL compatibility, standard pricing                    RDS PostgreSQL
-Existing Oracle/SQL Server workload, need managed hosting               RDS Oracle / SQL Server
-Massive scale, global distribution                                      Aurora Global Database
-Primarily key-value or document workload                                DynamoDB instead 
-Data warehouse / analytics                                              Redshift instead
+Scenario_______Consider
+New app on AWS, relational workload____Aurora (MySQL/PostgreSQL compat.)
+Need full PostgreSQL compatibility, standard pricing_____RDS PostgreSQL
+Existing Oracle/SQL Server workload, need managed hosting_____RDS Oracle / SQL Server
+Massive scale, global distribution_____Aurora Global Database
+Primarily key-value or document workload______DynamoDB instead 
+Data warehouse / analytics______Redshift instead
 
 RDS is well-suited to any application that already thinks in tables, relationships, and SQL — and wants the operational complexity handled for it. The main trade-off versus running your own EC2-hosted database is cost (you pay a premium for the managed service) against operational savings (no DBAs managing backups, patching, or failover manually).
